@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    // ----------------------------
+    // File Layout
+    // ----------------------------
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // ----------------------------
+    // Module / ESM Settings
+    // ----------------------------
+    "module": "NodeNext",               // ESM support
+    "moduleResolution": "NodeNext",
+    "moduleDetection": "force",
+    "target": "ES2022",
+    "lib": ["ESNext"],
+
+    // ----------------------------
+    // TypeScript strictness
+    // ----------------------------
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // ----------------------------
+    // Node & Discord.js types
+    // ----------------------------
+    "types": ["node"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,               // avoids false positives in node_modules
+
+    // ----------------------------
+    // Source Maps & Declaration
+    // ----------------------------
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // ----------------------------
+    // ts-node / tsx compatibility
+    // ----------------------------
+    "isolatedModules": false,
+    "verbatimModuleSyntax": false
+  },
+
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
